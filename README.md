@@ -69,7 +69,6 @@ Log a habit in a single tap, keep your momentum, and watch your streaks grow.
 <img src="screenshots/05-amount.png" alt="Amount habits" width="145" />
 <img src="screenshots/06-notes.png" alt="Day notes" width="145" />
 <img src="screenshots/07-customize.png" alt="Personalize" width="145" />
-<img src="screenshots/08-private.png" alt="Free &amp; private" width="145" />
 
 <sub><b>Today</b> · <b>Focus</b> · <b>Statistics</b> · <b>Insights</b> · <b>Amounts</b> · <b>Notes</b> · <b>Personalize</b> · <b>Free &amp; private</b></sub>
 
@@ -227,7 +226,7 @@ Streak runs on Android, Windows and Linux:
 | Android | ✅ Supported |
 | Windows | ✅ Supported |
 | Linux | ✅ Supported |
-| iOS | 🚧 In progress |
+| iOS | ✅ Supported |
 | macOS | 📅 Planned |
 
 <details>
@@ -399,5 +398,3 @@ help as much as a coffee does.
 Released under the <a href="LICENSE"><b>GNU GPLv3</b></a>, with the <a href="ADDITIONAL_TERMS.md">attribution term</a> of its section 7(b).
 
 </div>
-#   L e v e l i n g  
- 
